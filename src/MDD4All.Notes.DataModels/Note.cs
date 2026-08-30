@@ -16,5 +16,8 @@ namespace MDD4All.Notes.DataModels
 
         [JsonProperty("description")]
         public string Description { get; set; } = "";
+
+        [JsonProperty("timestamp")]
+        public DateTime Timestamp { get; set; }
     }
 }
